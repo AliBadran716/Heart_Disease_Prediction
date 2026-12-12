@@ -1,8 +1,10 @@
 # Heart Disease Prediction Project
 
+> Team project (Team 7), forked from [ahmedalii3/Heart_Disease_Prediction](https://github.com/ahmedalii3/Heart_Disease_Prediction).
+
 ## Overview
 
-This project aims to predict the presence of heart disease using the Cleveland heart disease dataset. By leveraging various machine learning algorithms, we developed models to assist healthcare professionals in making informed diagnostic decisions. The project evaluates the performance of multiple algorithms and explores potential enhancements for future work.
+This project aims to predict the presence of heart disease using the UCI Heart Disease dataset (920 patients from Cleveland, Hungary, Switzerland and VA Long Beach). By leveraging various machine learning algorithms, we developed models to assist healthcare professionals in making informed diagnostic decisions. The project evaluates the performance of multiple algorithms and explores potential enhancements for future work.
 
 ## EDA
 
@@ -70,8 +72,8 @@ Potential enhancements for the predictive models include:
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/yourusername/heart-disease-prediction.git
-    cd heart-disease-prediction
+    git clone https://github.com/AliBadran716/heart_disease_prediction.git
+    cd heart_disease_prediction
     ```
 
 2. Create a virtual environment and activate it:
@@ -87,16 +89,15 @@ Potential enhancements for the predictive models include:
 
 ## Usage
 
-1. Ensure the Cleveland heart disease dataset is available in the project directory.
-2. Run the Jupyter notebooks to preprocess the data, train models, and evaluate performance:
+1. Start Jupyter and open `Team_7_Machine_Learning_Project.ipynb`:
     ```sh
     jupyter notebook
     ```
-3. Follow the notebooks for detailed steps on data preprocessing, model training, and evaluation.
+2. Run the cells in order. The notebook downloads the dataset itself from [Public-Datasets](https://github.com/AliBadran716/Public-Datasets/tree/main/UCI%20Heart%20Disease%20Data), so you need an internet connection but no local data file.
 
 ## Results
 
-The project results are summarized in the final report and detailed in the Jupyter notebooks. Model performance metrics and visualizations are provided for each algorithm.
+Model performance metrics and visualizations for each algorithm are in the notebook, and the test accuracies are summarized under Key Findings above.
 
 ## Contributing
 
